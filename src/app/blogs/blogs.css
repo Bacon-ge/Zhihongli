@@ -28,3 +28,12 @@
 .blog-article-dazzling .blog-prose p{text-align:justify}
 .blog-article-dazzling .blog-prose .artwork{margin:34px 0}
 @media(max-width:760px){.blog-article-dazzling .blog-masthead h1{font-size:32px}.blog-article-dazzling .blog-prose .artwork{margin:28px 0}}
+
+@font-face{font-family:CollapsedSong;src:url('../../../public/blog-assets/2026-12-08/NotoSerifSC.woff2') format('woff2');font-weight:100 900;font-display:swap}
+.blog-article-collapsed{--blog-font:'Times New Roman',CollapsedSong,'Noto Serif SC','Source Han Serif SC',serif;background:#fdfbf7;color:var(--blog-ink)}
+.blog-article-collapsed .blog-masthead h1{line-height:1.25;text-wrap:initial;letter-spacing:-.02em}
+.blog-article-collapsed .blog-cover img{object-position:center}
+.blog-article-collapsed .blog-prose p{text-align:justify}
+.blog-article-collapsed .blog-prose h2{font-family:var(--blog-font);font-size:23px;line-height:1.6;font-weight:600;color:var(--blog-green);letter-spacing:.01em;margin:2.4em 0 1em}
+.blog-article-collapsed .blog-prose .artwork{margin:28px 0 34px}
+@media(max-width:760px){.blog-article-collapsed .blog-masthead h1{font-size:32px}.blog-article-collapsed .blog-prose h2{font-size:21px}.blog-article-collapsed .blog-prose .artwork{margin:24px 0 28px}}

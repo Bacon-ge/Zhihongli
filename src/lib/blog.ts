@@ -8,6 +8,15 @@ export const BLOG_IMAGE_ROOT = '/blog-assets/2026-11-16/';
 
 export const BLOG_POSTS = [
   {
+    slug: 'ai-collapsed-time',
+    title: 'AI与坍缩的时间',
+    date: '2026-12-08',
+    excerpt: '我是一个静不下心来写prompt的人，我相信很多人也是。',
+    imageRoot: '/blog-assets/2026-12-08/',
+    cover: 'hero.jpg',
+    coverAlt: '被压扁的沙漏与怀表',
+  },
+  {
     slug: 'promised-to-be-dazzling',
     title: 'Promised to Be, Dazzling',
     date: '2026-11-21',
